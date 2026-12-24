@@ -1,5 +1,5 @@
 context:
-  version: "0.33.0"
+  version: "0.34.0"
 
 package:
   name: undoc
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/iyulab/undoc/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 79d20551684b91bb1750a3779273dabb496d98dd2f241e73f387bfadb9d83c14
+  sha256: 8715c55b0bb617843dc5d37eeb7599e01da7a90896c7e7a90d328854f55dc344
 
 build:
   number: 0
